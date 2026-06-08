@@ -1,0 +1,101 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: black;
+    color: white;
+    height: 100vh;
+    font-size: 2rem;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+}
+
+.container{
+    display: grid;
+    grid-template-columns:repeat(3, 1fr);
+    grid-template-rows:70px 70px 70px 70px 70px 70px  70px 70px;
+    grid-template-areas: 
+    "header header header"
+    "article1 article1 Advertise"
+    "article2 article2 Advertise"
+    "article3 article3 Advertise"
+    "article4 article4 Advertise"
+    "article5 article5 Advertise"
+    "article6 article6 Advertise"
+    "footer footer footer";
+     width: 90%;
+height: 90%;
+    gap: 5px;
+    text-align: center;
+}
+
+.container > div{
+    align-content: center;
+}
+
+.header{
+    grid-area: header;
+    background-color: green;
+     border: 2px solid yellow;
+    border-radius: 20px;
+}
+
+.article1{
+    grid-area: article1;
+    background-color: rgb(168, 24, 24);
+    border: 2px solid gold;
+    border-radius: 20px;
+}
+
+.article2{
+    grid-area: article2;
+    background-color: rgb(168, 24, 24);
+    border: 2px solid gold;
+        border-radius: 20px;
+
+}
+.article3{
+    grid-area: article3;
+    background-color: rgb(168, 24, 24);
+    border: 2px solid gold;
+        border-radius: 20px;
+
+}
+.article4{
+    grid-area: article4;
+    background-color: rgb(168, 24, 24);
+    border: 2px solid gold;
+        border-radius: 20px;
+
+}
+.article5{
+    grid-area: article5;
+    background-color: rgb(168, 24, 24);
+    border: 2px solid gold;
+        border-radius: 20px;
+
+}
+.article6{
+    grid-area: article6;
+    background-color: rgb(168, 24, 24);
+    border: 2px solid gold;
+        border-radius: 20px;
+
+}
+.Advertise{
+    grid-area: Advertise;
+    background-color: lightgreen;
+        border-radius: 20px;
+
+    color: navy;
+    font-weight: bolder;
+}
+.footer{
+    grid-area: footer;
+    background-color: green;
+    border: 2px solid yellow;
+    border-radius: 20px;
+}
